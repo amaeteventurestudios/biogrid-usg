@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Pilot Inquiry | BioGrid Networks</title>
+  <meta name="description" content="Submit a structured pilot inquiry to BioGrid Networks. BioGrid is seeking 3–5 pilot sites in remote or operationally constrained industrial and defense environments." />
+  <meta name="robots" content="noindex, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Pilot Inquiry | BioGrid Networks" />
+  <meta property="og:description" content="Request a pilot discussion with BioGrid Networks. Distributed biological sensing infrastructure for remote industrial and defense environments." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://biogrid.umanahsystems.com/pilot.html" />
+  <meta property="og:image" content="https://biogrid.umanahsystems.com/images/biogrid-og-preview.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta property="og:image:alt" content="BioGrid Networks — Distributed biological sensing infrastructure for industrial and defense environments" />
+  <meta property="og:site_name" content="BioGrid Networks" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pilot Inquiry | BioGrid Networks" />
+  <meta name="twitter:description" content="Request a pilot discussion with BioGrid Networks. Distributed biological sensing infrastructure for remote industrial and defense environments." />
+  <meta name="twitter:image" content="https://biogrid.umanahsystems.com/images/biogrid-og-preview.jpg" />
+  <meta name="twitter:image:alt" content="BioGrid Networks — Distributed biological sensing infrastructure for industrial and defense environments" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/biogrid-logo.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/form.css" />
+</head>
+<body>
+
+<div class="site-shell">
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="/" class="nav__brand">
+        <img src="images/biogrid-logo.png" alt="BioGrid Networks" class="nav__logo" />
+        <span class="nav__brand-primary">BioGrid</span><span class="nav__brand-secondary"> Networks</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/#problem">The Problem</a></li>
+        <li><a href="/#how-it-works">How It Works</a></li>
+        <li><a href="pilot.html" class="nav__cta nav__cta--active">Pilot Inquiry</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== PAGE HEADER ===================== -->
+  <header class="form-header">
+    <div class="container">
+      <p class="form-header__label">Pilot Program</p>
+      <h1 class="form-header__title">Structured Pilot Inquiry</h1>
+      <div class="section-divider"></div>
+      <p class="form-header__program">BioGrid Networks</p>
+    </div>
+  </header>
+
+  <!-- ===================== FORM SECTION ===================== -->
+  <main class="form-main">
+    <div class="container">
+
+      <div class="form-intro">
+        <p>BioGrid Networks is currently seeking <strong>3–5 pilot sites</strong> in remote or operationally constrained environments.</p>
+        <p>Provide basic operational details below to determine pilot alignment.</p>
+      </div>
+
+      <div class="form-wrap">
+        <form class="inquiry-form" id="inquiryForm" novalidate>
+
+          <!-- Row: Full Name + Organization -->
+          <div class="form-row form-row--2col">
+            <div class="form-group">
+              <label class="form-label" for="fullName">
+                Full Name <span class="form-required">*</span>
+              </label>
+              <input
+                class="form-input"
+                type="text"
+                id="fullName"
+                name="full_name"
+                placeholder="Full name"
+                autocomplete="name"
+                required
+              />
+              <span class="form-error" id="fullNameError">This field is required.</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="organization">
+                Organization <span class="form-required">*</span>
+              </label>
+              <input
+                class="form-input"
+                type="text"
+                id="organization"
+                name="organization"
+                placeholder="Organization name"
+                autocomplete="organization"
+                required
+              />
+              <span class="form-error" id="organizationError">This field is required.</span>
+            </div>
+          </div>
+
+          <!-- Row: Role + Email -->
+          <div class="form-row form-row--2col">
+            <div class="form-group">
+              <label class="form-label" for="roleTitle">
+                Role / Title <span class="form-required">*</span>
+              </label>
+              <input
+                class="form-input"
+                type="text"
+                id="roleTitle"
+                name="role_title"
+                placeholder="Your role or title"
+                autocomplete="organization-title"
+                required
+              />
+              <span class="form-error" id="roleTitleError">This field is required.</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="workEmail">
+                Work Email <span class="form-required">*</span>
+              </label>
+              <input
+                class="form-input"
+                type="email"
+                id="workEmail"
+                name="work_email"
+                placeholder="you@organization.com"
+                autocomplete="email"
+                required
+              />
+              <span class="form-error" id="workEmailError">A valid work email is required.</span>
+            </div>
+          </div>
+
+          <!-- Row: Phone + Sector -->
+          <div class="form-row form-row--2col">
+            <div class="form-group">
+              <label class="form-label" for="phone">
+                Phone <span class="form-optional">(optional)</span>
+              </label>
+              <input
+                class="form-input"
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+1 000 000 0000"
+                autocomplete="tel"
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="sector">
+                Sector <span class="form-required">*</span>
+              </label>
+              <div class="form-select-wrap">
+                <select class="form-select" id="sector" name="sector" required>
+                  <option value="" disabled selected>Select sector</option>
+                  <option value="Mining">Mining</option>
+                  <option value="Oil &amp; Gas">Oil &amp; Gas</option>
+                  <option value="Offshore Platforms">Offshore Platforms</option>
+                  <option value="Industrial Process Water">Industrial Process Water</option>
+                  <option value="Defense Installation">Defense Installation</option>
+                  <option value="Emergency Response">Emergency Response</option>
+                  <option value="Other">Other (please specify)</option>
+                </select>
+                <i class="fas fa-chevron-down form-select-arrow"></i>
+              </div>
+              <span class="form-error" id="sectorError">Please select a sector.</span>
+            </div>
+          </div>
+
+          <!-- Full-width: Environment Description -->
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="environmentDescription">
+                Operational Environment Description <span class="form-required">*</span>
+              </label>
+              <textarea
+                class="form-textarea"
+                id="environmentDescription"
+                name="environment_description"
+                rows="7"
+                placeholder="Briefly describe:&#10;&#10;— Site constraints (remote, high-dust, humidity, etc.)&#10;— Current biological monitoring method&#10;— Primary uncertainty or delay challenge"
+                required
+              ></textarea>
+              <span class="form-error" id="environmentDescriptionError">This field is required.</span>
+            </div>
+          </div>
+
+          <!-- Submit -->
+          <div class="form-submit-wrap">
+            <button type="submit" class="btn btn--primary btn--form" id="submitBtn">
+              <span class="btn-label">Request Pilot Discussion</span>
+              <span class="btn-loading" aria-hidden="true"><i class="fas fa-circle-notch fa-spin"></i> Submitting…</span>
+            </button>
+            <p class="form-submit-error" id="formSubmitError" aria-live="polite"></p>
+          </div>
+
+          <!-- Privacy Notice -->
+          <div class="form-privacy">
+            <i class="fas fa-lock"></i>
+            <p>Submitted information is used solely for pilot evaluation and direct communication regarding BioGrid deployment. Information is not sold or shared for marketing purposes. <a href="privacy.html">Privacy Policy</a></p>
+          </div>
+
+        </form>
+      </div>
+      <!-- /form-wrap -->
+
+    </div>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="images/biogrid-logo.png" alt="BioGrid Networks" class="footer__logo" />
+        <p class="footer__name">BioGrid Networks</p>
+        <p class="footer__sub">A Program of Umanah Systems Group</p>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__info">
+        <p>Hardware built under the <strong>Crucible</strong> framework.</p>
+        <p>Operating System powered by <strong>Reydious</strong>.</p>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__links">
+        <a href="https://umanahsystems.com" target="_blank" rel="noopener noreferrer">Umanah Systems Group</a>
+        <span class="footer__sep">|</span>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <p class="footer__copy">&copy; <span id="year"></span> Umanah Systems Group. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
+
+</div><!-- /site-shell -->
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+/* ==========================================================================
+   BioGrid Networks — Privacy Policy Page Styles
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   POLICY HEADER
+   -------------------------------------------------------------------------- */
+.policy-header {
+  padding: 80px 0 64px;
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.policy-header__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-steel);
+  margin-bottom: 16px;
+}
+
+.policy-header__title {
+  color: var(--color-navy);
+  margin-bottom: 20px;
+}
+
+.policy-header .section-divider {
+  margin-bottom: 24px;
+}
+
+.policy-header__meta {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: 8px;
+}
+
+.policy-header__date {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+/* --------------------------------------------------------------------------
+   POLICY MAIN
+   -------------------------------------------------------------------------- */
+.policy-main {
+  padding: 80px 0 96px;
+  background-color: var(--color-bg);
+}
+
+.policy-body {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* --------------------------------------------------------------------------
+   POLICY INTRO
+   -------------------------------------------------------------------------- */
+.policy-intro {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  padding: 36px 40px;
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-steel);
+  margin-bottom: 0;
+  text-align: left;
+}
+
+/* --------------------------------------------------------------------------
+   POLICY SECTION
+   -------------------------------------------------------------------------- */
+.policy-section {
+  padding: 48px 0;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.policy-section:last-of-type {
+  border-bottom: none;
+}
+
+.policy-section__num {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--color-copper);
+  margin-bottom: 10px;
+}
+
+.policy-section__title {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin-bottom: 20px;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.policy-section p {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.policy-section p:last-child {
+  margin-bottom: 0;
+}
+
+.policy-section a {
+  color: var(--color-steel);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.policy-section a:hover {
+  color: var(--color-navy);
+}
+
+/* --------------------------------------------------------------------------
+   POLICY LIST
+   -------------------------------------------------------------------------- */
+.policy-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 20px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg-alt);
+}
+
+.policy-list li {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.5;
+}
+
+.policy-list li:last-child {
+  border-bottom: none;
+}
+
+.policy-list li::before {
+  content: '—';
+  color: var(--color-steel);
+  font-size: 0.8rem;
+  margin-top: 1px;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   POLICY STATEMENT (highlighted)
+   -------------------------------------------------------------------------- */
+.policy-statement {
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  color: var(--color-navy) !important;
+  padding: 20px 24px;
+  background-color: var(--color-bg-alt);
+  border-left: 3px solid var(--color-copper);
+  margin-bottom: 20px !important;
+}
+
+/* --------------------------------------------------------------------------
+   POLICY CONTACT BLOCK
+   -------------------------------------------------------------------------- */
+.policy-contact {
+  padding: 28px 32px;
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-navy);
+  margin-top: 16px;
+}
+
+.policy-contact__org {
+  font-weight: 600 !important;
+  color: var(--color-navy) !important;
+  font-size: 1rem !important;
+  margin-bottom: 12px !important;
+}
+
+.policy-contact p {
+  margin-bottom: 8px !important;
+}
+
+/* --------------------------------------------------------------------------
+   POLICY FOOTER NAV
+   -------------------------------------------------------------------------- */
+.policy-footer-nav {
+  text-align: center;
+  padding-top: 64px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE
+   -------------------------------------------------------------------------- */
+@media (max-width: 600px) {
+  .policy-header {
+    padding: 56px 0 48px;
+  }
+
+  .policy-intro {
+    padding: 24px 20px;
+  }
+
+  .policy-contact {
+    padding: 20px 20px;
+  }
+}
